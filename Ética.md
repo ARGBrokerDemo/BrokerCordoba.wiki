@@ -28,9 +28,19 @@ En el caso de que un integrante del grupo divulgue los datos de la base de datos
 
 En el caso de que un integrante del grupo utilizara el código para fines personales, legalmente el resto del equipo debe efectuar la denuncia al tribunal arbitral y de disciplina del Consejo Profesional por violación del artículo 21, inciso 8 “Todo Profesional de Informática debe cuidarse para no cometer ni permitir o contribuir a que se cometan actos de injusticia en perjuicio de otro profesional”. En relación al Código Penal Argentino la utilización de un código de un programa para fines personales sin autorización podría constituir un delito de violación a los derechos de autor o de propiedad intelectual. En el contexto legal este tipo de delito podría estar contemplado en el artículo 72 de la Ley 11.723, que establece sanciones por violación de derechos de autor y propiedad intelectual. Las sanciones pueden variar desde multas económicas hasta penas de prisión, dependiendo de la gravedad del delito y otros factores atenuantes o agravantes.
 
+**9. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker**
 
+**10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker**
 
+**11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker**
 
+**12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien**
+
+**13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales**
+
+**14. Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas**
+
+**15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente**
 
 
 
