@@ -93,6 +93,7 @@ Reglamento General de Protección de Datos: Si ARGBroker maneja datos de ciudada
 Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha firmado varios acuerdos bilaterales con otros países para cooperar en la lucha contra los delitos cibernéticos. Estos acuerdos facilitan el intercambio de información y la asistencia mutua en la investigación de incidentes de seguridad cibernética que afecten a empresas argentinas a nivel internacional. 
 
 ### 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker
+Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, el instrumento legal respaldaría a ARGBroker es el convenio de Budapest ya que uno de los puntos principales de dicho convenio es la tipificación de los ciberdelitos que se pueden cometer contra la confidencialidad de los sistemas y datos informáticos, computadoras, contenidos e incluso violaciones de los derechos de autor. El convenio incluye disposiciones relacionadas con el derecho penal material, como tipos penales y aspectos procesales para obtener pruebas en entornos digitales. También establece las medidas que deben adoptarse a nivel nacional y disposiciones de cooperación internacional.
 
 ### 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien
 
@@ -119,6 +120,7 @@ Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha fir
 
 
 ### 14. Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas
+En caso de que un cliente decida reemplazar ARGBroker por otro sistema, desde el punto de vista ético se aconseja aceptar de buena gana la decisión del cliente y en el mejor de lo casos ayudarlo a facilitar ese cambio, tampoco se debe hablar mal del cliente ni del colega que se hace cargo de proveer el nuevo sistema y se debe mantener canales abiertos por si en un futuro el cliente desee volver a contar con nuestros servicios. Una buena practica sería también establecer todo el procedimiento a seguir en caso de cambio de proveedor dentro del contrato para evitar malentendidos en un futuro.
 
 ### 15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente
 
