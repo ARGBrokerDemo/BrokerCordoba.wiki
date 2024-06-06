@@ -72,6 +72,8 @@ Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha fir
 
 ### 15. Si un usuario denuncia a ARGBroker por divulgación de sus datos personales, a que legislación recurrió el mismo y como ARGBroker puede respaldarse jurídicamente
 
+Si un usuario denuncia a ARGBroker por la divulgación de sus datos personales, recurrirá a la Ley de Protección de los Datos Personales de Argentina, específicamente la Ley N° 25.326. Esta ley regula el tratamiento de datos personales para garantizar el derecho a la intimidad de las personas.
+La empresa debe demostrar que ha adoptado las medidas técnicas y organizativas necesarias para garantizar la seguridad y confidencialidad de los datos personales, evitando su adulteración, pérdida, consulta o tratamiento no autorizado.
 
 
 
