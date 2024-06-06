@@ -47,6 +47,26 @@ Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha fir
 ### 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien
 
 ### 13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales
+Medidas Técnicas y Organizativas:
+  Garantizar la seguridad y confidencialidad de los datos personales.
+  Evitar la adulteración, pérdida, consulta o tratamiento no autorizado de los datos.
+  Implementar mecanismos para detectar cualquier desviación en el manejo de los datos, ya sea intencional o accidental​​.
+Integridad y Seguridad:
+  Los datos personales deben registrarse solo en archivos, registros o bancos de datos que cumplan con condiciones técnicas de integridad y seguridad 
+  adecuadas​​.
+Consentimiento Informado:
+  Asegurarse de que el tratamiento de datos personales cuente con el consentimiento libre, expreso e informado del titular, el cual debe constar por 
+  escrito o mediante otro medio que permita su verificación​​.
+Calidad de los Datos:
+  Recolectar datos personales que sean ciertos, adecuados, pertinentes y no excesivos en relación con la finalidad para la que se obtienen.
+  Asegurarse de que los datos sean exactos y actualizarlos cuando sea necesario.
+  Destruir los datos cuando ya no sean necesarios para los fines para los que fueron recolectados​​.
+Derecho de Acceso y Rectificación:
+  Almacenar los datos de modo que permitan el ejercicio del derecho de acceso, rectificación y supresión por parte de su titular​​.
+Confidencialidad:
+  Imponer un deber de confidencialidad a todas las personas que intervengan en cualquier fase del tratamiento de datos personales, incluso después de 
+  finalizada su relación con el titular del archivo​​.
+
 
 ### 14. Si el cliente decide reemplazar a ARGBroker por otro proveedor, describir cómo se debe actuar de manera ética ante el cliente y los colegas
 
