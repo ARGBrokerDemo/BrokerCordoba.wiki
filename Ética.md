@@ -30,8 +30,36 @@ A nivel provincial (Córdoba): Los profesionales y la empresa deben registrarse 
 
 ### 3. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente
 
+Protección de Datos Personales
+Ley 25.326 de Protección de Datos Personales:
+
+Encriptación: Uso de encriptación (SSL/TLS) para proteger la comunicación y almacenamiento de datos.
+Autenticación y Autorización: Mecanismos robustos de autenticación (2FA) y autorización.
+Auditorías y Registros: Mantener registros de actividades y transacciones para auditorías y cumplir normativas.
+Seguridad de la Información
+Acceso Restringido: Solo personal autorizado debe acceder a sistemas y datos sensibles.
+Copia de Seguridad: Implementar sistemas de backup y recuperación de datos.
+Cumplimiento de Normativas Financieras
+
+Ley de Mercado de Capitales (Ley 26.831):
+
+Transparencia: Asegurar transparencia y seguridad en las transacciones bursátiles.
 
 ### 4. Enumerar los pasos para que ARGBroker sea parte del Registro Nacional de software
+
+Registro Nacional de Software
+
+Revisión de requisitos: Verificar los requisitos establecidos por la Secretaría de Emprendedores y de la Pequeña y Mediana Empresa del Ministerio de Producción.
+Preparación de Documentación: Descripción del Software: Documentación técnica y funcional del software.
+Evidencia de Propiedad Intelectual: Documentos que acrediten la propiedad intelectual del software.
+Certificados de Calidad: Presentar certificaciones de calidad del software (por ejemplo, normas ISO/IEC).
+Presentación de Solicitud: Completar y presentar el formulario de inscripción disponible en la web del Registro Nacional de Software.
+Adjuntar la documentación requerida.
+Pago de Tasas: Realizar el pago de las tasas correspondientes al proceso de registro.
+Revisión y Aprobación: La solicitud será revisada por la entidad correspondiente, y si cumple con todos los requisitos, se otorgará la inscripción.
+Recepción de Certificado: Una vez aprobada, se recibirá el certificado de inscripción que acredita que ARGBroker forma parte del Registro Nacional de Software.
+
+Estos pasos asegurarán que ARGBroker opere de manera legal y segura, cumpliendo con todas las normativas vigentes y ofreciendo una plataforma eficiente para las transacciones bursátiles en el MERVAL.
 
 
 ### 5. Si un integrante del grupo no realiza el trámite de matriculación, que pena le corresponde a nivel provincial
