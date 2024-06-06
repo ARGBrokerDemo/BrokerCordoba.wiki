@@ -2,9 +2,31 @@
 
 ### 1. Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con que cláusulas
 
+Constitución de la Empresa
+Tipo de Empresa: La empresa tecnológica ISPC Cba se constituirá como una Sociedad Anónima (S.A.) en Córdoba, Argentina. Este tipo de entidad es adecuada para empresas que buscan crecer y limitar la responsabilidad de sus socios.
 
+Estructura Organizativa
+Socios: Los socios fundadores serán los accionistas de la empresa, con un capital inicial y porcentajes de participación definidos.
+CEO (Chief Executive Officer): Designado por la junta directiva, responsable de la gestión diaria y la implementación de estrategias.
+Empleados: Contratados para diversas funciones, incluyendo desarrollo de software, marketing, ventas y soporte técnico.
+
+Contratos
+Los empleados y socios tendrán contratos formales con las siguientes cláusulas:
+
+Objeto del Contrato: Descripción del puesto y responsabilidades.
+Duración: Plazo del contrato y condiciones para renovaciones.
+Remuneración: Salario, beneficios y bonos.
+Confidencialidad: Acuerdo de no divulgación de información sensible.
+Propiedad Intelectual: Derechos sobre invenciones, desarrollos o descubrimientos realizados durante el empleo.
+Terminación del Contrato: Condiciones para la finalización del contrato, incluyendo preaviso y causales de despido.
+Cláusula de No Competencia: Restricciones para evitar que los empleados trabajen con competidores tras la terminación del contrato.
 
 ### 2. Describir quiénes y ante quien deben matricularse a nivel provincial para ejercer la Profesión
+
+Personas Físicas (Agentes de Bolsa): Deben estar matriculados ante la Comisión Nacional de Valores (CNV).
+Personas Jurídicas (Empresas): La empresa ISPC Cba debe registrarse como intermediario ante la CNV.
+Ante quién deben matricularse
+A nivel provincial (Córdoba): Los profesionales y la empresa deben registrarse en la Inspección de Personas Jurídicas de Córdoba (IPJ) para operar legalmente en la provincia.
 
 ### 3. Describir que requerimientos deben cumplir el código programado y las bases de datos según la legislación vigente
 
