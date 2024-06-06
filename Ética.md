@@ -30,7 +30,17 @@ En el caso de que un integrante del grupo utilizara el código para fines person
 
 ### 9. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker
 
+En Argentina, la protección de datos y la integridad de las bases de datos están respaldados por la siguientes leyes y regulaciones:
+Ley de protección de datos personales ( Ley N° 25.326): Esta ley protege los datos personales. Garantizando el derecho al honor y a la intimidad. ARGBroker puede usar esta ley para denunciar adulteraciones y solicitar medidas de protección y reparación.
+Ley de delitos informáticos (Ley N° 26388): Esta ley tipifica los delitos informáticos, incluyendo la adulteración de datos. ARGBroker puede denunciar la adulteración como un delito informático. Lo que podría llevar a una investigación y sanción para los responsables.
+Regulación de la Comisión Nacional de Valores (CNV): Como intermediario en la Bolsa de Valores de Buenos Aires, ARGBroker está sujeto a la regulación de la CNV, que puede intervenir en casos de adulteración que afecten la integridad del mercado y los intereses de los inversores.
+
 ### 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker
+
+Cuando se trata de adulteración de la Base de Datos a Nivel Internacional. ARGBroker está respaldada por:
+Convenio de Budapest sobre Ciberdelincuencia: Este tratado internacional armoniza las leyes de los países miembros respecto a los delitos informáticos y promueve la cooperación internacional. Argentina ha firmado este convenio, permitiendo a ARGBroker colaborar con otros países en la investigación y persecución de delitos informáticos transnacionales. 
+Reglamento General de Protección de Datos: Si ARGBroker maneja datos de ciudadanos europeos, el GDPR de la Unión Europea puede ser aplicable. Este reglamento establece normas estrictas sobre la protección de datos personales y obliga a la empresa a tomar medidas en caso de violaciones de datos.
+Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha firmado varios acuerdos bilaterales con otros países para cooperar en la lucha contra los delitos cibernéticos. Estos acuerdos facilitan el intercambio de información y la asistencia mutua en la investigación de incidentes de seguridad cibernética que afecten a empresas argentinas a nivel internacional. 
 
 ### 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker
 
