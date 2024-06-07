@@ -97,6 +97,8 @@ Si los datos de la base de datos son adulterados de manera externa, a nivel inte
 
 ### 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien
 
+Cuando se incurre en una negligencia se debe acudir al instrumento legal llamado "contrato de servicio" o acuerdo de nivel de servicio (SLA, por sus siglas en inglés), allí se establecen las responsabilidades y las obligaciones. 
+
 ### 13. Cómo ARGBroker debe implementar seguridad según la Ley de Protección de Datos Personales
 * Medidas Técnicas y Organizativas:
   Garantizar la seguridad y confidencialidad de los datos personales.
