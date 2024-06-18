@@ -80,14 +80,14 @@ En el caso de que un integrante del grupo utilizara el código para fines person
 
 ### 9. Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker
 
+El instrumento legal respaldaría a ARGBroker es el convenio de Budapest ya que uno de los puntos principales de dicho convenio es la tipificación de los ciberdelitos que se pueden cometer contra la confidencialidad de los sistemas y datos informáticos, computadoras, contenidos e incluso violaciones de los derechos de autor. El convenio incluye disposiciones relacionadas con el derecho penal material, como tipos penales y aspectos procesales para obtener pruebas en entornos digitales. También establece las medidas que deben adoptarse a nivel nacional y disposiciones de cooperación internacional.
+
+### 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker
+
 En Argentina, la protección de datos y la integridad de las bases de datos están respaldados por la siguientes leyes y regulaciones:
 Ley de protección de datos personales ( Ley N° 25.326): Esta ley protege los datos personales. Garantizando el derecho al honor y a la intimidad. ARGBroker puede usar esta ley para denunciar adulteraciones y solicitar medidas de protección y reparación.
 Ley de delitos informáticos (Ley N° 26388): Esta ley tipifica los delitos informáticos, incluyendo la adulteración de datos. ARGBroker puede denunciar la adulteración como un delito informático. Lo que podría llevar a una investigación y sanción para los responsables.
 Regulación de la Comisión Nacional de Valores (CNV): Como intermediario en la Bolsa de Valores de Buenos Aires, ARGBroker está sujeto a la regulación de la CNV, que puede intervenir en casos de adulteración que afecten la integridad del mercado y los intereses de los inversores.
-
-### 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker
-
-Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, el instrumento legal respaldaría a ARGBroker es el convenio de Budapest ya que uno de los puntos principales de dicho convenio es la tipificación de los ciberdelitos que se pueden cometer contra la confidencialidad de los sistemas y datos informáticos, computadoras, contenidos e incluso violaciones de los derechos de autor. El convenio incluye disposiciones relacionadas con el derecho penal material, como tipos penales y aspectos procesales para obtener pruebas en entornos digitales. También establece las medidas que deben adoptarse a nivel nacional y disposiciones de cooperación internacional.
 
 ### 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker
 
