@@ -87,13 +87,14 @@ Regulación de la Comisión Nacional de Valores (CNV): Como intermediario en la 
 
 ### 10. Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker
 
+Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, el instrumento legal respaldaría a ARGBroker es el convenio de Budapest ya que uno de los puntos principales de dicho convenio es la tipificación de los ciberdelitos que se pueden cometer contra la confidencialidad de los sistemas y datos informáticos, computadoras, contenidos e incluso violaciones de los derechos de autor. El convenio incluye disposiciones relacionadas con el derecho penal material, como tipos penales y aspectos procesales para obtener pruebas en entornos digitales. También establece las medidas que deben adoptarse a nivel nacional y disposiciones de cooperación internacional.
+
+### 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker
+
 Cuando se trata de adulteración de la Base de Datos a Nivel Internacional. ARGBroker está respaldada por:
 Convenio de Budapest sobre Ciberdelincuencia: Este tratado internacional armoniza las leyes de los países miembros respecto a los delitos informáticos y promueve la cooperación internacional. Argentina ha firmado este convenio, permitiendo a ARGBroker colaborar con otros países en la investigación y persecución de delitos informáticos transnacionales. 
 Reglamento General de Protección de Datos: Si ARGBroker maneja datos de ciudadanos europeos, el GDPR de la Unión Europea puede ser aplicable. Este reglamento establece normas estrictas sobre la protección de datos personales y obliga a la empresa a tomar medidas en caso de violaciones de datos.
 Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha firmado varios acuerdos bilaterales con otros países para cooperar en la lucha contra los delitos cibernéticos. Estos acuerdos facilitan el intercambio de información y la asistencia mutua en la investigación de incidentes de seguridad cibernética que afecten a empresas argentinas a nivel internacional. 
-
-### 11. Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARGBroker
-Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, el instrumento legal respaldaría a ARGBroker es el convenio de Budapest ya que uno de los puntos principales de dicho convenio es la tipificación de los ciberdelitos que se pueden cometer contra la confidencialidad de los sistemas y datos informáticos, computadoras, contenidos e incluso violaciones de los derechos de autor. El convenio incluye disposiciones relacionadas con el derecho penal material, como tipos penales y aspectos procesales para obtener pruebas en entornos digitales. También establece las medidas que deben adoptarse a nivel nacional y disposiciones de cooperación internacional.
 
 ### 12. Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien
 
